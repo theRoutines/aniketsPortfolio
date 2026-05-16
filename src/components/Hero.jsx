@@ -58,7 +58,7 @@ const Hero = () => {
               Hello, I'm
             </h2>
             <h1 className="hero-text-item text-6xl md:text-8xl font-bold text-pine-teal tracking-tighter leading-none">
-               <br /> SHUKLA
+               <br />ANIKET SHUKLA
             </h1>
           </div>
           
